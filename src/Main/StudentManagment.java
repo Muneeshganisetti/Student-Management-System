@@ -1,8 +1,6 @@
 package Main;
 import Model.Student;
 import Service.StudentService;
-
-
 import java.util.Scanner;
 public class StudentManagment {
     void main(){
